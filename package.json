@@ -1,6 +1,6 @@
 {
   "name": "@djong/rate-limit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency rate limiting and abuse protection library for Node.js, Deno, Bun, and Edge runtimes.",
   "type": "module",
   "main": "./src/index.js",
