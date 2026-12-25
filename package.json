@@ -1,0 +1,54 @@
+{
+  "name": "@djong/rate-limit",
+  "version": "0.1.0",
+  "description": "Zero-dependency rate limiting and abuse protection library for Node.js, Deno, Bun, and Edge runtimes.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "files": [
+    "src/",
+    "types/",
+    "README.md",
+    "README.id.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahabatservice/djong-rate-limit.git"
+  },
+  "homepage": "https://github.com/sahabatservice/djong-rate-limit#readme",
+  "bugs": {
+    "url": "https://github.com/sahabatservice/djong-rate-limit/issues"
+  },
+  "keywords": [
+    "rate-limit",
+    "rate-limiter",
+    "token-bucket",
+    "sliding-window",
+    "fixed-window",
+    "security",
+    "middleware",
+    "zero-dependency",
+    "typescript",
+    "nodejs",
+    "djong"
+  ],
+  "author": "sahabatservice <sahabatservice@gmail.com>",
+  "license": "MIT",
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
